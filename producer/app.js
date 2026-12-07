@@ -38,20 +38,29 @@
   modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
 
+  const thumbOf = (w) => w.thumb || (w.video && w.video.type === 'drive' ? `https://drive.google.com/thumbnail?id=${w.video.id}&sz=w1600` : '');
+
   /* ---------- featured ---------- */
   const feat = works.filter((w) => w.featured).sort((a, b) => a.featured - b.featured).slice(0, 6);
   $('#featured-list').innerHTML = feat.map((w, i) => `
     <button class="feat" data-i="${works.indexOf(w)}">
+      <div class="feat__meta">
+        <span class="feat__num mono">(${String(i + 1).padStart(2, '0')}) — ${esc(w.category)}</span>
+        <span class="feat__title">${esc(w.title)}</span>
+        <span class="feat__credits mono">${esc(credits(w)).replace(/ \/ /g, '<br>')}</span>
+      </div>
       <div class="feat__media">
-        ${w.thumb ? `<img src="${esc(w.thumb)}" alt="" loading="lazy">` : `<span class="feat__ph">[ ${esc(w.title)} — still ]</span>`}
+        <span class="feat__ph">[ ${esc(w.title)} — still ]</span>
+        ${thumbOf(w) ? `<img src="${esc(thumbOf(w))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
         <span class="feat__watch"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M0 0L11 6.5L0 13Z" fill="currentColor"/></svg>Watch</span>
       </div>
-      <div class="feat__meta">
-        <span class="feat__num">(${String(i + 1).padStart(2, '0')})</span>
-        <span class="feat__title">${esc(w.title)}</span>
-        <span class="feat__credits">${esc(w.category)}<br>${esc(credits(w))}</span>
-      </div>
     </button>`).join('');
+
+  // slow reveal on scroll
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { threshold: 0.2 });
+    document.querySelectorAll('.feat').forEach((el) => io.observe(el));
+  } else document.querySelectorAll('.feat').forEach((el) => el.classList.add('is-in'));
 
   /* ---------- archive ---------- */
   let cat = 'All', view = 'list';
@@ -68,7 +77,7 @@
     list.innerHTML = ws.map((w) => `<button class="row" data-i="${works.indexOf(w)}"><span class="row__t">${esc(w.title)}</span><span class="row__c">${esc(credits(w))}</span><span class="row__k">${esc(w.category)}</span></button>`).join('');
     grid.innerHTML = ws.map((w) => `
       <button class="tile" data-i="${works.indexOf(w)}">
-        <div class="tile__img" style="${w.thumb ? `background-image:url('${esc(w.thumb)}')` : ''}"></div>
+        <div class="tile__img" style="${thumbOf(w) ? `background-image:url('${esc(thumbOf(w))}')` : ''}"></div>
         <span class="tile__t">${esc(w.title)}</span>
         <span class="tile__c">${esc(credits(w))}</span>
       </button>`).join('');
@@ -92,7 +101,7 @@
   list.addEventListener('mouseover', (e) => {
     const r = e.target.closest('.row'); if (!r) return;
     const w = works[+r.dataset.i];
-    if (w.thumb) { prevImg.style.backgroundImage = `url('${w.thumb}')`; prevImg.textContent = ''; }
+    if (thumbOf(w)) { prevImg.style.backgroundImage = `url('${thumbOf(w)}')`; prevImg.textContent = ''; }
     else { prevImg.style.backgroundImage = ''; prevImg.textContent = '[ ' + w.title + ' ]'; }
     prev.classList.add('is-on');
   });

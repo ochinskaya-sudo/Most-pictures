@@ -38,6 +38,6 @@ window.WORKS = [
   { title: 'Big Cup', director: '', dop: '', production: 'Lastik', category: 'Animation', featured: null, video: null, thumb: null },
   { title: 'Uralsib HR Campaign', director: '', dop: '', production: 'Kollektiv / Lastik', category: 'Animation', featured: null, video: null, thumb: null },
 
-  { title: 'What Do We Do?', director: 'Grigory Dobrygin', dop: 'Mikhail Krichman', production: '1h 37m', category: 'Film', featured: null, video: null, thumb: null },
-  { title: 'Short film', director: 'Mikhail Segal', dop: 'Maxim Trapo', production: '6:34', category: 'Film', featured: null, video: null, thumb: null }
+  { title: 'Feature film', director: 'Grigory Dobrygin', dop: 'Mikhail Krichman', production: '1h 37m', category: 'Film', featured: null, video: null, thumb: null },
+  { title: 'What Do We Do?', director: 'Mikhail Segal', dop: 'Maxim Trapo', production: '6:34', category: 'Film', featured: null, video: { type: 'drive', id: '1xpbL6lSrBBG0jN9SIe4X2vOenJ03ux16' }, thumb: null }
 ];

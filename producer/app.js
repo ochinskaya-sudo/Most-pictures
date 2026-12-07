@@ -56,7 +56,7 @@
   /* ---------- archive ---------- */
   let cat = 'All', view = 'list';
   const list = $('#archive-list'), grid = $('#archive-grid'), prev = $('#preview'), prevImg = prev.querySelector('.preview__img');
-  function current() { return cat === 'All' ? works : works.filter((w) => w.category === cat); }
+  function current() { const ws = cat === 'All' ? works : works.filter((w) => w.category === cat); return [...ws.filter((w) => !w.featured), ...ws.filter((w) => w.featured)]; }
   function renderFilters() {
     $('#filters').innerHTML = CATS.map((c) => {
       const n = c === 'All' ? works.length : works.filter((w) => w.category === c).length;

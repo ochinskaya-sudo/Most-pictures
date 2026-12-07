@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatiana Ochinskaya — Producer</title>
+<meta name="description" content="Tatiana Ochinskaya — producer. TV commercials since 2010, DAU, executive producer of “Sheena 667”.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-link" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero__page">
+    <h1 class="hero__name">Tatiana<br>Ochinskaya</h1>
+    <span class="hero__year" aria-hidden="true">2010—</span>
+
+    <ol class="hero__rows">
+      <li><span class="n">00</span><span class="t ind">Born and raised on DAU project then moved to advertisement.</span><span class="tag">DAU</span></li>
+      <li><span class="n"></span><span class="t">Shooting TV commercials since 2010,</span><span class="tag">TVC</span></li>
+      <li><span class="n"></span><span class="t ind">teaching at Moscow Film School,</span><span class="tag">MFS</span></li>
+      <li><span class="n"></span><span class="t">executive producer of “Sheena 667” feature film.</span><span class="tag">FILM</span></li>
+      <li class="empty"></li><li class="empty"></li>
+    </ol>
+
+    <div class="hero__bar hero__bar--short"></div>
+    <div class="hero__brands">
+      <span class="n"></span>
+      <span class="t">Shot commercials for Yandex, Sber, Wildberries, MTS, Beeline, MegaFon, McDonalds, PepsiCo, Intel, M-video, Samsung, Huawei, Martini, Zewa, Microsoft, GazPromBank, Rambler, Bakcell, Ford, Kaspersky, Rich and many more.</span>
+    </div>
+
+    <nav class="hero__nav">
+      <a href="#featured">01 → Featured work</a>
+      <a href="#archive">02 → Archive</a>
+      <a href="#contact">03 → Contact</a>
+    </nav>
+
+    <div class="hero__bar hero__bar--full"></div>
+    <a class="hero__next" href="#featured">
+      <span class="n">01</span><span class="t">Featured work ↓</span><span class="tag">(06)</span>
+    </a>
+  </div>
+</header>
+
+
+
+<!-- ============ FEATURED ============ -->
+<main>
+<section class="featured" id="featured">
+  <div class="sec-head">
+    <h2><span class="secn mono">01</span>Featured work</h2>
+    <span class="mono">(06)</span>
+  </div>
+  <div class="featured__list" id="featured-list"></div>
+</section>
+
+<!-- ============ ARCHIVE ============ -->
+<section class="archive" id="archive">
+  <div class="archive__bar">
+    <h2><span class="secn mono">02</span>Archive</h2>
+    <div class="archive__filters mono" id="filters"></div>
+    <div class="archive__views mono">
+      <button data-view="list" class="is-on">[ List ]</button>
+      <button data-view="grid">[ Grid ]</button>
+    </div>
+  </div>
+  <div class="archive__list" id="archive-list"></div>
+  <div class="archive__grid" id="archive-grid" hidden></div>
+  <div class="preview" id="preview" aria-hidden="true"><div class="preview__img"></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <span class="secn mono">03 — Contact</span>
+  <h2>Let’s make it.</h2>
+  <div class="contact__links mono">
+    <a class="btn" href="mailto:ochinskaya@gmail.com">ochinskaya@gmail.com</a>
+    <a href="tel:+79030015821">+7 903 001 58 21</a>
+  </div>
+  <footer class="mono"><span>Tatiana Ochinskaya — Producer</span><span>©2026</span></footer>
+</section>
+</main>
+
+<!-- ============ PLAYER ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__inner">
+    <div class="modal__head">
+      <span class="modal__title" id="modal-title"></span>
+      <button class="modal__close mono" id="modal-close" aria-label="Close video">Close ✕</button>
+    </div>
+    <div class="modal__player" id="modal-player"></div>
+    <div class="modal__credits mono" id="modal-credits"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

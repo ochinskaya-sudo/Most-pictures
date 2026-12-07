@@ -12,7 +12,7 @@ window.WORKS = [
   { title: 'Sber Zvuk', director: 'Alexey Platonov', dop: 'Nadya Stepanova (art dir)', production: 'Lastik', category: 'Animation', featured: 6, video: { type: 'drive', id: '1fz_ZfC4qJfVz_R1oc3jY9W73-k-wMWdS' }, thumb: null },
 
   { title: 'Sber — Education Loan', director: 'Roman Duneshenko', dop: 'Vladimir Shiyan', production: 'Takeshot', category: 'Commercials', featured: null, video: { type: 'drive', id: '1SNok7YfFRq3SNcu7inrQJlsK3Hyqi3tc' }, thumb: null },
-  { title: 'Pyaterochka — Rokubsy', director: '', dop: '', production: '', category: 'Commercials', featured: null, video: { type: 'drive', id: '1-uvPGRXowIMFQwfx5ACuuGlIxVRBi-Br' }, thumb: null },
+  { title: 'Pyaterochka — Rokubsy', director: 'Igor Isakov', dop: 'Vladimir Volmer', production: 'Takeshot', category: 'Commercials', featured: null, video: { type: 'drive', id: '1-uvPGRXowIMFQwfx5ACuuGlIxVRBi-Br' }, thumb: null },
   { title: 'Intel', director: 'Alexey Krupnik', dop: 'Denis Firstov', production: 'Stereotactic', category: 'Commercials', featured: 4, video: { type: 'drive', id: '1Ka61bYLPrOk3fgokNW2mSmqalkeT3EP1' }, thumb: null },
   { title: 'Sberbank', director: 'Kirill Novikov', dop: 'Andrey Mayka', production: 'Stink', category: 'Commercials', featured: null, video: { type: 'drive', id: '15k_uspxU9lbDk_W0uSsthBrZDvtUp2dL' }, thumb: null },
   { title: 'Sberbank E-Apteka', director: 'Lastik', dop: 'Volodya Shiyan', production: 'Zebra Hero', category: 'Commercials', featured: null, video: { type: 'drive', id: '1prVzbk1VTmyOv4KgOAqSZv2KYke61bQl' }, thumb: null },

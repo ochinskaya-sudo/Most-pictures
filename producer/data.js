@@ -26,7 +26,7 @@ window.WORKS = [
   { title: 'Samsung Galaxy A', director: 'Alexander Soloviev', dop: 'Yasia Skrynnikova', production: 'Focus Films', category: 'Commercials', featured: null, video: null, thumb: null },
   { title: 'Egor Creed — You Are My Galaxy', director: 'Sergey Shubin', dop: 'Vladimir Ushakov', production: 'Focus Films', category: 'Commercials', featured: null, video: null, thumb: null },
   { title: 'Ravon', director: 'Nigel Simpkiss', dop: 'Andrew Boulter', production: 'Focus Films', category: 'Commercials', featured: null, video: null, thumb: null },
-  { title: 'Beeline', director: 'Alexander Soloviev', dop: 'Mikhail Khasaya', production: 'Metrafilms', category: 'Commercials', featured: null, video: null, thumb: null },
+  { title: 'Beeline', director: 'Alexander Soloviev', dop: 'Mikhail Khasaya', production: 'Metrafilms', category: 'Commercials', featured: null, video: { type: 'drive', id: '1l0s1CesogFscifqVtFoo-riv0HfebQqi' }, thumb: null },
   { title: 'Kaspersky', director: 'Artur Miroshnichenko', dop: 'Konstantin Silakov', production: 'Bake House', category: 'Commercials', featured: null, video: null, thumb: null },
 
   { title: 'Beru Back to School', director: 'Kirill Kulagin', dop: 'Artem Sadovnikov', production: 'Stink', category: 'Documentary', featured: null, video: null, thumb: null },
@@ -38,6 +38,6 @@ window.WORKS = [
   { title: 'Big Cup', director: '', dop: '', production: 'Lastik', category: 'Animation', featured: null, video: null, thumb: null },
   { title: 'Uralsib HR Campaign', director: '', dop: '', production: 'Kollektiv / Lastik', category: 'Animation', featured: null, video: null, thumb: null },
 
-  { title: 'Sheena 667', director: 'Grigory Dobrygin', dop: 'Mikhail Krichman', production: '1h 37m', category: 'Film', featured: null, video: { type: 'drive', id: '1nA7eRUuhveO55zXHAt5AbuF8YmjPogsX' }, thumb: null },
+  { title: 'Sheena 667', director: 'Grigory Dobrygin', dop: 'Mikhail Krichman', production: '1h 37m', category: 'Film', featured: null, video: null, thumb: null },
   { title: 'What Do We Do?', director: 'Mikhail Segal', dop: 'Maxim Trapo', production: '6:34', category: 'Film', featured: null, video: { type: 'drive', id: '1xpbL6lSrBBG0jN9SIe4X2vOenJ03ux16' }, thumb: null }
 ];

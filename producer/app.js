@@ -38,7 +38,8 @@
   modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
 
-  const thumbOf = (w) => w.thumb || (w.video && w.video.type === 'drive' ? `https://drive.google.com/thumbnail?id=${w.video.id}&sz=w1600` : '');
+  const driveThumb = (w) => (w.video && w.video.type === 'drive' ? `https://drive.google.com/thumbnail?id=${w.video.id}&sz=w1600` : '');
+  const thumbOf = (w) => w.thumb || driveThumb(w);
 
   /* ---------- featured ---------- */
   const feat = works.filter((w) => w.featured).sort((a, b) => a.featured - b.featured).slice(0, 6);
@@ -51,7 +52,7 @@
       </div>
       <div class="feat__media">
         <span class="feat__ph">[ ${esc(w.title)} — still ]</span>
-        ${thumbOf(w) ? `<img src="${esc(thumbOf(w))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
+        ${thumbOf(w) ? `<img src="${esc(thumbOf(w))}" alt="" loading="lazy" data-fb="${esc(w.thumb ? driveThumb(w) : '')}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb='';}else{this.remove();}">` : ''}
         <span class="feat__watch"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M0 0L11 6.5L0 13Z" fill="currentColor"/></svg>Watch</span>
       </div>
     </button>`).join('');
